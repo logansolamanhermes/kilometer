@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
+<rect width="1600" height="1100" fill="#F4F4F5"/>
+<rect x="0" y="0" width="56" height="1100" fill="#3F3F46"/><line x1="56" y1="60" x2="38" y2="60" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="64" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">00</text><line x1="56" y1="141" x2="46" y2="141" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="222" x2="46" y2="222" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="303" x2="38" y2="303" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="307" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">03</text><line x1="56" y1="384" x2="46" y2="384" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="465" x2="46" y2="465" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="546" x2="38" y2="546" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="550" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">06</text><line x1="56" y1="627" x2="46" y2="627" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="708" x2="46" y2="708" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="789" x2="38" y2="789" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="793" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">09</text><line x1="56" y1="870" x2="46" y2="870" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="951" x2="46" y2="951" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="1032" x2="38" y2="1032" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="1036" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">12</text><text x="28" y="1076" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#EA580C" text-anchor="middle" font-weight="700">KM</text>
+<text x="72" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#EA580C" text-anchor="start" font-weight="700">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<rect x="560" y="220" width="480" height="620" fill="#F4F4F5" stroke="#3F3F46" stroke-width="2"/>
+<text x="800" y="540" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="40" letter-spacing="1.5" fill="#3F3F46" text-anchor="middle" font-weight="700">KILOMETER</text>
+<text x="800" y="580" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" letter-spacing="1.5" fill="#EA580C" text-anchor="middle" font-weight="700">ENDURANCE.</text>
+<rect x="1180" y="276" width="330" height="52" fill="#F4F4F5" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="1192" y="308" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#3F3F46" text-anchor="start" font-weight="700">RACE-BIB SAFETY-PIN HANGTAG — HEAT-SET, 40 MM</text>
+<line x1="1180" y1="302" x2="1040" y2="340" stroke="#EA580C" stroke-width="1.5"/>
+<circle cx="1040" cy="340" r="5" fill="#EA580C"/>
+<rect x="1180" y="406" width="330" height="52" fill="#F4F4F5" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="1192" y="438" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#3F3F46" text-anchor="start" font-weight="700">NECK RIBBON — MANTRA REPEAT</text>
+<line x1="1180" y1="432" x2="1040" y2="470" stroke="#EA580C" stroke-width="1.5"/>
+<circle cx="1040" cy="470" r="5" fill="#EA580C"/>
+<rect x="1180" y="536" width="330" height="52" fill="#F4F4F5" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="1192" y="568" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#3F3F46" text-anchor="start" font-weight="700">CARE + SIZE — MONO 8 PT</text>
+<line x1="1180" y1="562" x2="1040" y2="600" stroke="#EA580C" stroke-width="1.5"/>
+<circle cx="1040" cy="600" r="5" fill="#EA580C"/>
+<rect x="1180" y="666" width="330" height="52" fill="#F4F4F5" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="1192" y="698" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#3F3F46" text-anchor="start" font-weight="700">HEM BADGE — WOVEN, EDGE-STITCHED</text>
+<line x1="1180" y1="692" x2="1040" y2="730" stroke="#EA580C" stroke-width="1.5"/>
+<circle cx="1040" cy="730" r="5" fill="#EA580C"/>
+<text x="72" y="900" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#EA580C" text-anchor="start" font-weight="700">RULE — EVERY LABEL CARRIES ONE JOB. IF IT NEEDS TWO, IT IS TWO LABELS.</text>
+<text x="72" y="940" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#52525B" text-anchor="start" font-weight="400">PLACEMENT TOLERANCE ±2 MM · STITCH COLOUR MATCHES THE GARMENT, NEVER THE ACCENT.</text>
+<text x="72" y="1084" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#52525B">KILOMETER® — ENDURANCE. · ONE RULE PER DIAGRAM</text>
+</svg>

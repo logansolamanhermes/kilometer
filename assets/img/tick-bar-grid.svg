@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#F4F4F5"/>
+<rect x="0" y="0" width="56" height="900" fill="#3F3F46"/><line x1="56" y1="60" x2="38" y2="60" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="64" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">00</text><line x1="56" y1="125" x2="46" y2="125" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="190" x2="46" y2="190" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="255" x2="38" y2="255" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="259" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">03</text><line x1="56" y1="320" x2="46" y2="320" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="385" x2="46" y2="385" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="450" x2="38" y2="450" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="454" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">06</text><line x1="56" y1="515" x2="46" y2="515" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="580" x2="46" y2="580" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="645" x2="38" y2="645" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="649" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">09</text><line x1="56" y1="710" x2="46" y2="710" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="775" x2="46" y2="775" stroke="#F4F4F5" stroke-width="2"/><line x1="56" y1="840" x2="38" y2="840" stroke="#F4F4F5" stroke-width="2"/><text x="28" y="844" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#F4F4F5" text-anchor="middle" font-weight="600">12</text><text x="28" y="876" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#EA580C" text-anchor="middle" font-weight="700">KM</text>
+<text x="72" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#EA580C" text-anchor="start" font-weight="700">FIG 03.2 — DISTANCE-MARKER GRID · SPECIMEN</text>
+<line x1="72" y1="130" x2="72" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="136" y1="130" x2="136" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="200" y1="130" x2="200" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="264" y1="130" x2="264" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="328" y1="130" x2="328" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="392" y1="130" x2="392" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="456" y1="130" x2="456" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="520" y1="130" x2="520" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="584" y1="130" x2="584" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="648" y1="130" x2="648" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="712" y1="130" x2="712" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="776" y1="130" x2="776" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="840" y1="130" x2="840" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="904" y1="130" x2="904" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="968" y1="130" x2="968" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1032" y1="130" x2="1032" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1096" y1="130" x2="1096" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1160" y1="130" x2="1160" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1224" y1="130" x2="1224" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1288" y1="130" x2="1288" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1352" y1="130" x2="1352" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1416" y1="130" x2="1416" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="1480" y1="130" x2="1480" y2="800" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="130" x2="1536" y2="130" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="194" x2="1536" y2="194" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="258" x2="1536" y2="258" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="322" x2="1536" y2="322" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="386" x2="1536" y2="386" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="450" x2="1536" y2="450" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="514" x2="1536" y2="514" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="578" x2="1536" y2="578" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="642" x2="1536" y2="642" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="706" x2="1536" y2="706" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="72" y1="770" x2="1536" y2="770" stroke="#3F3F46" stroke-width="0.5" opacity="0.25"/>
+<line x1="662" y1="506" x2="938" y2="506" stroke="#3F3F46" stroke-width="5"/><line x1="662" y1="506" x2="662" y2="481" stroke="#3F3F46" stroke-width="3"/><line x1="690" y1="506" x2="690" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="717" y1="506" x2="717" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="745" y1="506" x2="745" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="772" y1="506" x2="772" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="800" y1="506" x2="800" y2="481" stroke="#3F3F46" stroke-width="3"/><line x1="828" y1="506" x2="828" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="855" y1="506" x2="855" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="883" y1="506" x2="883" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="910" y1="506" x2="910" y2="492" stroke="#3F3F46" stroke-width="3"/><line x1="938" y1="506" x2="938" y2="481" stroke="#3F3F46" stroke-width="3"/><rect x="784" y="400" width="32" height="87" fill="#EA580C"/><text x="800" y="384.1" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" letter-spacing="1.5" fill="#EA580C" text-anchor="middle" font-weight="700">KM</text>
+<rect x="560" y="220" width="480" height="480" fill="none" stroke="#EA580C" stroke-width="1.5" stroke-dasharray="6 4"/><text x="568" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#EA580C" text-anchor="start" font-weight="700">CLEAR SPACE = 0.5X</text>
+<text x="72" y="160" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#EA580C" text-anchor="start" font-weight="700">X-HEIGHT = 1 UNIT</text>
+<text x="72" y="190" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#52525B" text-anchor="start" font-weight="400">LANE WIDTH = 8 UNITS · CLEAR SPACE = 0.5X</text>
+<text x="1080" y="300" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#EA580C" text-anchor="start" font-weight="700">PORTAL CENTRED</text>
+<line x1="1060" y1="310" x2="920" y2="380" stroke="#EA580C" stroke-width="1.5"/>
+<text x="72" y="860" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#EA580C" text-anchor="start" font-weight="700">RULE — EVERYTHING LOCKS TO THE 64-PX GRID. NOTHING FLOATS FREE.</text>
+<text x="72" y="884" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#52525B">KILOMETER® — ENDURANCE. · ONE RULE PER DIAGRAM</text>
+</svg>
